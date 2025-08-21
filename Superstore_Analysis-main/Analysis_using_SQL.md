@@ -19,8 +19,8 @@ USE db_sql_projects;
 CREATE TABLE Store (
     Row_ID           INT AUTO_INCREMENT PRIMARY KEY,
     Order_ID         VARCHAR(100),
-    Order_Date       DATE,
-    Ship_Date        DATE,
+    Order_Date       Varchar(100),
+    Ship_Date        Varchar(100),
     Ship_Mode        VARCHAR(100),
     Customer_ID      VARCHAR(100),
     Customer_Name    VARCHAR(100),
