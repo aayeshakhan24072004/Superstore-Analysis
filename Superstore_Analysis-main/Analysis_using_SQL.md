@@ -50,7 +50,7 @@ CREATE TABLE Store (
 ```sql
 SHOW VARIABLES LIKE 'secure_file_priv';
 
-LOAD DATA INFILE 'C:/ProgramData/MySQL/MySQL Server 8.0/Uploads/superstore_2016.csv'
+LOAD DATA INFILE 'C:/ProgramData/MySQL/MySQL Server 8.0/Uploads/order.csv'
 INTO TABLE Store
 FIELDS TERMINATED BY ','
 ENCLOSED BY '"'
