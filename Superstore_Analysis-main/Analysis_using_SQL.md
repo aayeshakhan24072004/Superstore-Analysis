@@ -93,8 +93,8 @@ IGNORE 1 ROWS
 ```sql
 SET SQL_SAFE_UPDATES = 0;
 
-UPDATE store SET order_date = STR_TO_DATE(order_date, '%Y-%m-%d');
-UPDATE store SET ship_date = STR_TO_DATE(ship_date, '%Y-%m-%d');
+UPDATE store SET order_date = STR_TO_DATE(order_date, '%d-%m-%Y');
+UPDATE store SET ship_date = STR_TO_DATE(ship_date, '%d-%m-%Y');
 
 ALTER TABLE store
 MODIFY order_date DATE,
